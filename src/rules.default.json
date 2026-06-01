@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "note": "Bundled deterministic rules. Each rule matches if any term appears in the transaction's merchant/description (case-insensitive). First match wins, in array order — put more specific rules first.",
+  "rules": [
+    { "id": "stripe-fee", "label": "Stripe fees", "terms": ["stripe fee", "stripe billing", "stripe charge"], "category": "Banking & Fees" },
+    { "id": "stripe", "label": "Stripe payout", "terms": ["stripe"], "category": "Banking & Fees" },
+    { "id": "razorpay", "label": "Razorpay", "terms": ["razorpay"], "category": "Banking & Fees" },
+    { "id": "bank-fee", "label": "Bank fee", "terms": ["bank fee", "service charge", "wire fee", "atm fee", "overdraft", "nsf fee", "forex markup", "fx fee", "interchange"], "category": "Banking & Fees" },
+
+    { "id": "aws", "label": "AWS", "terms": ["aws", "amazon web services"], "category": "Cloud/Hosting" },
+    { "id": "gcp", "label": "Google Cloud", "terms": ["google cloud", "gcp", "g.co/cloud"], "category": "Cloud/Hosting" },
+    { "id": "azure", "label": "Microsoft Azure", "terms": ["azure"], "category": "Cloud/Hosting" },
+    { "id": "vercel", "label": "Vercel", "terms": ["vercel"], "category": "Cloud/Hosting" },
+    { "id": "netlify", "label": "Netlify", "terms": ["netlify"], "category": "Cloud/Hosting" },
+    { "id": "cloudflare", "label": "Cloudflare", "terms": ["cloudflare"], "category": "Cloud/Hosting" },
+    { "id": "digitalocean", "label": "DigitalOcean", "terms": ["digitalocean", "digital ocean"], "category": "Cloud/Hosting" },
+    { "id": "heroku", "label": "Heroku", "terms": ["heroku"], "category": "Cloud/Hosting" },
+    { "id": "render", "label": "Render", "terms": ["render.com"], "category": "Cloud/Hosting" },
+    { "id": "supabase", "label": "Supabase", "terms": ["supabase"], "category": "Cloud/Hosting" },
+    { "id": "mongodb", "label": "MongoDB Atlas", "terms": ["mongodb", "mongo atlas"], "category": "Cloud/Hosting" },
+    { "id": "fly", "label": "Fly.io", "terms": ["fly.io"], "category": "Cloud/Hosting" },
+
+    { "id": "google-ads", "label": "Google Ads", "terms": ["google ads", "google adwords", "adwords"], "category": "Marketing & Ads" },
+    { "id": "meta-ads", "label": "Meta Ads", "terms": ["meta platforms", "facebook ads", "facebk", "fb ads", "instagram ads"], "category": "Marketing & Ads" },
+    { "id": "linkedin-ads", "label": "LinkedIn Ads", "terms": ["linkedin"], "category": "Marketing & Ads" },
+    { "id": "twitter-ads", "label": "X / Twitter Ads", "terms": ["twitter ads", "x corp ads", "x ads"], "category": "Marketing & Ads" },
+    { "id": "mailchimp", "label": "Mailchimp", "terms": ["mailchimp", "intuit mailchimp"], "category": "Marketing & Ads" },
+    { "id": "hubspot", "label": "HubSpot", "terms": ["hubspot"], "category": "Marketing & Ads" },
+    { "id": "buffer", "label": "Buffer", "terms": ["buffer"], "category": "Marketing & Ads" },
+    { "id": "semrush", "label": "Semrush", "terms": ["semrush", "ahrefs"], "category": "Marketing & Ads" },
+
+    { "id": "github", "label": "GitHub", "terms": ["github"], "category": "Software/SaaS" },
+    { "id": "gitlab", "label": "GitLab", "terms": ["gitlab"], "category": "Software/SaaS" },
+    { "id": "slack", "label": "Slack", "terms": ["slack"], "category": "Software/SaaS" },
+    { "id": "notion", "label": "Notion", "terms": ["notion"], "category": "Software/SaaS" },
+    { "id": "linear", "label": "Linear", "terms": ["linear.app", "linear app"], "category": "Software/SaaS" },
+    { "id": "figma", "label": "Figma", "terms": ["figma"], "category": "Software/SaaS" },
+    { "id": "atlassian", "label": "Atlassian / Jira", "terms": ["atlassian", "jira", "confluence"], "category": "Software/SaaS" },
+    { "id": "zoom", "label": "Zoom", "terms": ["zoom.us", "zoom video"], "category": "Software/SaaS" },
+    { "id": "google-workspace", "label": "Google Workspace", "terms": ["google workspace", "google gsuite", "g suite"], "category": "Software/SaaS" },
+    { "id": "microsoft-365", "label": "Microsoft 365", "terms": ["microsoft 365", "msft 365", "office 365"], "category": "Software/SaaS" },
+    { "id": "openai", "label": "OpenAI", "terms": ["openai"], "category": "Software/SaaS" },
+    { "id": "anthropic", "label": "Anthropic", "terms": ["anthropic"], "category": "Software/SaaS" },
+    { "id": "1password", "label": "1Password", "terms": ["1password", "agilebits"], "category": "Software/SaaS" },
+    { "id": "datadog", "label": "Datadog", "terms": ["datadog"], "category": "Software/SaaS" },
+    { "id": "sentry", "label": "Sentry", "terms": ["sentry"], "category": "Software/SaaS" },
+    { "id": "twilio", "label": "Twilio", "terms": ["twilio"], "category": "Software/SaaS" },
+    { "id": "segment", "label": "Segment", "terms": ["segment.io", "segment.com"], "category": "Software/SaaS" },
+    { "id": "airtable", "label": "Airtable", "terms": ["airtable"], "category": "Software/SaaS" },
+    { "id": "adobe", "label": "Adobe", "terms": ["adobe"], "category": "Software/SaaS" },
+    { "id": "saas-generic", "label": "SaaS subscription", "terms": ["subscription", "monthly plan", "annual plan", ".io subscription"], "category": "Software/SaaS" },
+
+    { "id": "gusto", "label": "Gusto payroll", "terms": ["gusto"], "category": "Payroll & Contractors" },
+    { "id": "deel", "label": "Deel", "terms": ["deel"], "category": "Payroll & Contractors" },
+    { "id": "rippling", "label": "Rippling", "terms": ["rippling"], "category": "Payroll & Contractors" },
+    { "id": "remote", "label": "Remote.com", "terms": ["remote.com"], "category": "Payroll & Contractors" },
+    { "id": "razorpayx-payroll", "label": "RazorpayX Payroll", "terms": ["razorpayx", "xpayroll"], "category": "Payroll & Contractors" },
+    { "id": "payroll-generic", "label": "Payroll", "terms": ["payroll", "salary", "wages", "contractor payment", "upwork", "fiverr"], "category": "Payroll & Contractors" },
+
+    { "id": "airline", "label": "Airline", "terms": ["airlines", "indigo", "air india", "vistara", "united air", "delta air", "emirates", "lufthansa", "spicejet", "akasa"], "category": "Travel" },
+    { "id": "uber", "label": "Uber", "terms": ["uber"], "category": "Travel" },
+    { "id": "ola", "label": "Ola", "terms": ["ola cabs", "olacabs"], "category": "Travel" },
+    { "id": "lyft", "label": "Lyft", "terms": ["lyft"], "category": "Travel" },
+    { "id": "hotel", "label": "Hotel / lodging", "terms": ["hotel", "marriott", "hyatt", "airbnb", "oyo", "booking.com", "makemytrip", "expedia"], "category": "Travel" },
+    { "id": "rail", "label": "Rail", "terms": ["irctc", "railway", "amtrak"], "category": "Travel" },
+
+    { "id": "meals", "label": "Meals", "terms": ["restaurant", "cafe", "coffee", "starbucks", "swiggy", "zomato", "doordash", "ubereats", "uber eats", "dunkin", "mcdonald", "pizza", "catering", "bar &"], "category": "Meals & Entertainment" },
+
+    { "id": "wework", "label": "Coworking", "terms": ["wework", "regus", "coworking", "awfis", "91springboard"], "category": "Office & Supplies" },
+    { "id": "office-supply", "label": "Office supplies", "terms": ["staples", "office depot", "amazon.in", "amazon.com", "stationery", "ikea", "printer", "courier", "fedex", "dhl", "bluedart", "delhivery"], "category": "Office & Supplies" },
+    { "id": "rent", "label": "Office rent", "terms": ["office rent", "lease rent", "rent payment"], "category": "Office & Supplies" },
+    { "id": "utilities", "label": "Utilities", "terms": ["electricity", "internet bill", "broadband", "airtel", "jio", "act fibernet", "water bill"], "category": "Office & Supplies" },
+
+    { "id": "legal", "label": "Legal", "terms": ["law firm", "legal fees", "attorney", "advocate", "clerky", "stripe atlas"], "category": "Professional Fees" },
+    { "id": "accounting", "label": "Accounting", "terms": ["accountant", "accounting", "bookkeeping", "audit fees", "ca fees", "quickbooks", "zoho books", "xero"], "category": "Professional Fees" },
+    { "id": "consulting", "label": "Consulting", "terms": ["consulting", "consultant", "advisory fees"], "category": "Professional Fees" },
+
+    { "id": "gst", "label": "GST / tax", "terms": ["gst payment", "gst paid", "income tax", "tds", "advance tax", "irs", "tax payment", "vat", "zatca"], "category": "Taxes" },
+
+    { "id": "hardware", "label": "Hardware", "terms": ["apple store", "macbook", "dell", "lenovo", "best buy", "monitor", "keyboard", "laptop", "iphone", "croma", "reliance digital"], "category": "Equipment/Hardware" },
+
+    { "id": "rd", "label": "R&D / data", "terms": ["research", "dataset", "labeling", "scale ai", "huggingface", "hugging face", "lab supplies"], "category": "R&D" }
+  ]
+}
